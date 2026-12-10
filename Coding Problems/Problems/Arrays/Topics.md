@@ -7,7 +7,7 @@
 ## Level 1: Array Fundamentals
 
 - [x] 1\. Introduction to Arrays
-- [ ] 2\. Why Arrays?
+- [x] 2\. Why Arrays?
 - [ ] 3\. Advantages and Disadvantages of Arrays
 - [ ] 4\. Array Declaration
 - [ ] 5\. Array Initialization
