@@ -1,5 +1,5 @@
 
-public class IntroductionToArrays {
+  class IntroductionToArrays {
 
     public static void main(String[] args) {
 

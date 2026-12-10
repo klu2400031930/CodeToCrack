@@ -1,5 +1,5 @@
 
-public class WhyArrays {
+ class WhyArrays {
 
     public static void main(String[] args) {
 
